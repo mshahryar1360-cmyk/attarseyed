@@ -71,8 +71,14 @@ body{
   transition:.2s;
 }
 .btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
-.btn span:last-child{font-size:12px;opacity:.9}
-.phone{background:#287c4b}
+.btn span:last-child{
+  font-size:12px;
+  opacity:.9;
+  direction:ltr;
+  unicode-bidi:isolate;
+  text-align:left;
+  white-space:nowrap;
+}.phone{background:#287c4b}
 .rubika{background:#7851a9}
 .eitaa{background:#2788c9}
 .bale{background:#21976e}
